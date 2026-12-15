@@ -1,3 +1,7 @@
+<!-- status-badge:start -->
+[![Status: Maintained](https://img.shields.io/badge/status-Maintained-blue)](#current-status-dec-14-2026)
+<!-- status-badge:end -->
+
 # 💰 MONEY TRAP 2070
 
 **A 2D pixel-art co-op tag-team platformer.** Two hustlers from the tough streets of Sacramento, **Ronin VII** and **Jarron X**, have to escape a utopic, Gotham-style cyberpunk **New Sacramento 2070** by using money itself as the tool.
