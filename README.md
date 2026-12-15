@@ -2,6 +2,15 @@
 
 **A 2D pixel-art co-op tag-team platformer.** Two hustlers from the tough streets of Sacramento, **Ronin VII** and **Jarron X**, have to escape a utopic, Gotham-style cyberpunk **New Sacramento 2070** by using money itself as the tool.
 
+<!-- status-2026-12-14:start -->
+## Current status (Dec 14, 2026)
+
+- **What it is:** Money Trap 2070, a 2D pixel-art co-op tag-team platformer in plain JavaScript and HTML5 Canvas (Ronin VII and Jarron X in cyberpunk New Sacramento).
+- **Live / maintained:** Playable: https://money-trap-2070.vercel.app
+- **Just merged:** #1, the initial playable 8-level release with README and screenshots.
+- **Open PRs pending:** None.
+<!-- status-2026-12-14:end -->
+
 > *Money is not the score. Money is the tool. Stack it. Fold it. Spend it. Invest it. Lose it, and the trap closes.*
 
 - Plain JavaScript + HTML5 Canvas, with **0 dependencies**, no build step and no backend
